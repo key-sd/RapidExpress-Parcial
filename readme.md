@@ -5,6 +5,6 @@ Ingeniería en Desarrollo de Software
 Programación de Base de Datos
 
 ## Integrantes
-- Keyri Sanchez
-- Karla Morales
+- Keyri Daniela Sánchez u20240837
+- Karla Noemí Morales u20240731
 
